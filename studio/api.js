@@ -7,7 +7,7 @@ import { officialFile, WAV_HEADER } from './home.js';
 const ID = /^[a-z0-9]{16}$/, CLIP = /^[a-z0-9]{8}$/;
 const MAX_CLIP = 40 * 1024 * 1024;
 
-const ALLOW = (env) => String(env.ORIGINS || 'https://samuelling.github.io').split(',').map((s) => s.trim());
+const ALLOW = (env) => String(env.ORIGINS || 'https://linglab.org,https://samuelling.github.io').split(',').map((s) => s.trim());
 function cors(req, env) {
   const o = req.headers.get('origin') || '';
   const ok = ALLOW(env).includes(o) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);

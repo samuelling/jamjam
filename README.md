@@ -7,7 +7,7 @@ Every jammer's browser runs **everyone's** instruments, so instead of streaming 
 Every browser plays every event at that moment, so the whole band hears the same music.
 The idea comes from strategy-game networking, where every machine runs the same simulation and only the commands travel ("deterministic lockstep").
 
-**Play it:** https://samuelling.github.io/JamJam/ (open a studio, then send the invite).
+**Play it:** https://linglab.org/jamjam/ (open a studio, then send the invite).
 
 ## In the studio
 

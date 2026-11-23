@@ -4,7 +4,7 @@ A small Cloudflare Worker that collects anonymous session reports from the app a
 
 - **`worker.js`:** receives reports (`POST /report`) and serves them to the dashboard (`GET /summary`, which needs the admin key). A daily cron deletes anything older than 90 days.
 - **`../src/stats.js`:** the app side. It builds one report per page load and sends it each minute and when the page closes.
-- **`../admin.html`:** the dashboard, at `https://samuelling.github.io/JamJam/admin.html`. It asks once for the admin key and keeps it in that browser. `?demo=1` shows made-up data.
+- **`../admin.html`:** the dashboard, at `https://linglab.org/jamjam/admin.html`. It asks once for the admin key and keeps it in that browser. `?demo=1` shows made-up data.
 
 ## What a report holds
 

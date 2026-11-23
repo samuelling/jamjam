@@ -61,7 +61,7 @@ export function clean(r) {
   };
 }
 
-const ALLOW = (env) => String(env.ORIGINS || 'https://samuelling.github.io').split(',').map((s) => s.trim());
+const ALLOW = (env) => String(env.ORIGINS || 'https://linglab.org,https://samuelling.github.io').split(',').map((s) => s.trim());
 function cors(req, env) {
   const o = req.headers.get('origin') || '';
   const ok = ALLOW(env).includes(o) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);

@@ -7,7 +7,7 @@ preview_urls = false
 
 # Sites allowed to write (localhost is always allowed, for testing)
 [vars]
-ORIGINS = "https://samuelling.github.io"
+ORIGINS = "https://linglab.org,https://samuelling.github.io"
 
 # One Durable Object per studio holds its song
 [[durable_objects.bindings]]

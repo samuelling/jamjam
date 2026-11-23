@@ -7,7 +7,7 @@ preview_urls = false
 
 # Sites allowed to send reports and open the dashboard (localhost is always allowed, for testing)
 [vars]
-ORIGINS = "https://samuelling.github.io"
+ORIGINS = "https://linglab.org,https://samuelling.github.io"
 
 # Created 2026-11-02 (npx wrangler d1 create megajam-stats)
 [[d1_databases]]
