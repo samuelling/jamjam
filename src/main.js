@@ -2719,7 +2719,8 @@ function openGear() { renderHardware(); openDrawer('#hwDrawer'); }
 function closeDrawers() { $$('.drawer').forEach((d) => d.classList.add('hide')); }
 // the shared studio: every instrument hung on a pegboard. One click puts it on your desk.
 const FEATURED = ['github:samuelling/Acoustic@b540fd3b83f83014073f4a90e2ec769b34374763',   // pinned, so every jammer loads the identical code
-  'github:samuelling/BanJo@48418a168a719da15aed6291f145e6d9df9cb602'];
+  'github:samuelling/BanJo@48418a168a719da15aed6291f145e6d9df9cb602',
+  'github:samuelling/invisibledongles@7f67fcf75ddbab4d3c47c6245cfacef81fa58e9d/megajam'];   // Invisible Dongles: glass harp, Frisky, Orbitakt
 let featuredTried = false;
 async function loadFeatured() {
   if (featuredTried) return; featuredTried = true;
