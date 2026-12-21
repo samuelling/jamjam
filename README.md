@@ -134,6 +134,8 @@ The idea comes from strategy-game networking, where every machine runs the same 
   The studio shows tempo, your instruments, the keys and the chat.
   The gear button at the foot of the side tabs reveals the rest (quantize, lookahead, per-part timing and MIDI channels, external MIDI, the wiring view), and is remembered in this browser.
 - **The shared studio** is a pegboard wall of every instrument: the built-ins, featured libraries, and any library you've added.
+  The featured libraries are Acoustic, BanJo and [Invisible Dongles](https://linglab.org/invisibledongles/) (the glass harp, Frisky's music box and Orbitakt's kit, from other apps), each pinned to a commit so every jammer loads identical code (`FEATURED` in `src/main.js`).
+  `tests/dongles.test.cjs` checks the dongles play the same in two browsers; with `featured` it uses the pinned copy.
   One click on a tile puts it on your desk; "Hear it" auditions it.
   Featured: **Acoustic**, Sam's physically modelled acoustic guitar with a strumming hand ([samuelling/Acoustic](https://github.com/samuelling/Acoustic)), pinned to a commit so every jammer loads identical code.
   Its adapter runs the strumming hand on the room's clock with seeded randomness, so every browser strums the same chord the same way.
